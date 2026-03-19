@@ -1,0 +1,5 @@
+x = int(input("Digite a coordenada x: "))
+y = int(input("Digite a coordenada y: "))
+if (x > 0 and x < 10) and (y > 0 and y < 10):   print("Você esta dentro do quadrado.")
+elif ((x >= 0 and x <= 10) and (y>=0 and y<=10)) and ((x in(0, 10)) or (y in(0, 10))):   print("Você esta na fronteira.")
+else: print("Você esta fora do quadrado.")
