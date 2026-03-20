@@ -2,6 +2,9 @@
 Exercicios/Atividades sobre condicionais feitas no Vscode utilizando Python.
 Exercícios de Condicionais – Resumo
 
+Desafio - Triangulos
+Recebe os tres lados de um triangulo e verifica se ele é escaleno, isósceles ou equilatero. Também informa se é um triangulo retangulo.
+
 Exercício 1 – Temperatura  
 Recebe a temperatura em °C e classifica como fria, amena ou calor.
 
